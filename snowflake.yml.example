@@ -1,0 +1,23 @@
+definition_version: "2"
+
+entities:
+  your_app:
+    type: snowflake-app
+    identifier:
+      name: YOUR_APP_NAME
+      database: '"USER$YOUR_EMAIL@YOUR_COMPANY.COM"'
+      schema: PUBLIC
+    artifacts:
+      - src: ./*
+        dest: ./
+        ignore:
+          - node_modules
+          - .next
+          - .git
+          - output
+          - snowflake.log
+          - "*.mov"
+          - .env*
+
+    query_warehouse: YOUR_WAREHOUSE
+    code_workspace: '"USER$YOUR_EMAIL@YOUR_COMPANY.COM".PUBLIC.SNOWFLAKE_APPS'

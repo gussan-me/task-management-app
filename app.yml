@@ -1,0 +1,11 @@
+install:
+  commands:
+    - ["npm", "ci", "--include=dev", "--legacy-peer-deps"]
+
+run:
+  command: ["node", ".next/standalone/server.js"]
+
+profile:
+  label: "タスク管理"
+  description: "カンバン・サブタスク・ガントチャートで管理する社内タスク管理アプリ"
+  icon: "public/icon.svg"

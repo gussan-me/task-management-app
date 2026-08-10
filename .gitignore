@@ -1,0 +1,28 @@
+node_modules/
+.next/
+out/
+output/
+*.tsbuildinfo
+.env.local
+*.log
+.DS_Store
+.venv/
+
+# 検証・一時ツールの成果物(README用スクリーンショットはdocs/images/配下なので対象外)
+.playwright-cli/
+.cortex/
+/*.png
+
+# 実際のSnowflake接続情報・個人ワークスペース識別子を含むローカル専用ファイル
+.claude/CLAUDE.local.md
+snowflake.yml
+
+# Claude Codeのランタイム状態(秘密情報ではないがコミット対象外)
+.claude/scheduled_tasks.lock
+
+# 将来.env.localの派生ファイルが増えた場合の保険(テンプレートの.exampleは除外しない)
+.env*
+!.env*.example
+
+# Streamlitの標準的な秘密情報ファイルを将来使う場合の保険
+dashboard/.streamlit/secrets.toml
