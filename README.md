@@ -148,4 +148,3 @@ npm test
 `task-statuses`・`task-comments`・`checklist`・`time-entries`）は`vi.mock("@/lib/snowflake")`で
 SQL文字列・bindパラメータを検証する（実DBには接続しない）。`priority`・`status-colors`・
 `url-params`・`utils`はDBにアクセスしない純粋関数のテストで、モックを使わない通常のユニットテスト。
-# task-management-app
